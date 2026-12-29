@@ -1,0 +1,6 @@
+{
+  "name": "Ranzorr Camera",
+  "description": "Computational photography and cinema camera platform with Camera2 hardware capability discovery, manual pro controls, RAW1/RAW2 capture, R-LOG 1/2 transfer curves, 3D .cube LUT engine, and live scopes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

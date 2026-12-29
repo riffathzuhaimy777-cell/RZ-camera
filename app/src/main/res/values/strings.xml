@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Ranzorr Camera</string>
+    <string name="permission_camera_title">Camera Hardware Access</string>
+    <string name="permission_camera_body">Ranzorr Camera inspects your device\'s Camera2 sensors, RAW capabilities, dynamic range profiles, and encoders to deliver native computational photography and cinema capture.</string>
+    <string name="permission_audio_body">Microphone access enables 48 kHz stereo audio recording and real-time dBFS peak meters in Pro Video mode.</string>
+    <string name="action_grant_camera">Enable Camera</string>
+    <string name="action_grant_audio">Enable Audio</string>
+    <string name="action_open_hw_report">Inspect Hardware Report</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_export_json">Export JSON Report</string>
+    <string name="action_import_cube">Import .cube LUT</string>
+    <string name="action_export_cube">Export .cube</string>
+    <string name="action_capture">Capture</string>
+    <string name="action_record_start">Start Recording</string>
+    <string name="action_record_stop">Stop Recording</string>
+    <string name="action_switch_camera">Switch Camera</string>
+    <string name="action_gallery">Gallery</string>
+    <string name="action_lut_studio">LUT Studio</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_hardware">Hardware</string>
+    <string name="status_camera_unavailable">Camera hardware not available on this device or emulator. Hardware telemetry and LUT studio remain active.</string>
+    <string name="label_hw_report_title">Hardware Capability Analyser</string>
+    <string name="label_lut_studio_title">R-LOG &amp; 3D LUT Studio</string>
+    <string name="label_gallery_title">Capture Inspector</string>
+    <string name="label_settings_title">Camera Engine Settings</string>
+</resources>
